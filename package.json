@@ -1,0 +1,35 @@
+{
+  "name": "html-tailwind-boilerplate",
+  "version": "1.0.0",
+  "description": "A modern HTML boilerplate site with Tailwind CSS and vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "serve": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 3000",
+    "build": "echo 'No build step needed for vanilla HTML/CSS/JS'",
+    "lint": "echo 'Add your preferred linting tools here'"
+  },
+  "keywords": [
+    "html",
+    "tailwind",
+    "css",
+    "javascript",
+    "vanilla",
+    "boilerplate",
+    "responsive",
+    "modern"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "devDependencies": {},
+  "dependencies": {}
+}
